@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.cuerpo::after,
+.cabecera::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.cabecera {
+    border-bottom: 1px solid #333;
+    padding: 30px 0; 
+    margin-bottom: 20px;
+    background-color: antiquewhite;
+    text-align: right; 
+}
+
+.navegacion {
+    float: right; 
+    
+}
+
+.navegacion a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px; 
+    font-size: 14px;
+    display: inline-block; 
+    padding-right: 20px;
+}
+
+.cuerpo {
+    width: 100%;
+}
+
+.columna-lateral {
+    float: left; 
+    width: 24%;  
+    border: 1px solid #333;
+    padding: 15px;
+}
+
+.columna-central {
+    float: left; 
+    width: 48%;  
+    border: 1px solid #333;
+    padding: 15px;
+    margin: 0 2%; 
+}
+
+.columna-lateral > *,
+.columna-central > * {
+    margin-bottom: 15px;
+}
+
+.columna-lateral > *:last-child,
+.columna-central > *:last-child {
+    margin-bottom: 0;
+}
+
+.placeholder-imagen {
+    width: 100%;
+    height: 250px;
+    overflow: hidden; 
+}
+
+.columna-lateral p {
+    font-size: 13px;
+    border: 1px solid #333;
+    text-align: justify;
+}
+
+.texto-central p {
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.reproductor-video {
+    padding: 10px; 
+    width: 100%;
+}
+
+.reproductor-video iframe,
+.reproductor-video video {
+    display: block; 
+    width: 100%;
+    margin: 0 auto;
+}
+
+.imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
